@@ -1,0 +1,6 @@
+{
+  "name": "ÚLFR — Somatic Fluidity",
+  "description": "An interactive museum exhibition and real-time WebGL somatic fluid installation exploring stillness, volcanic agitation, and the berserkergang threshold.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
